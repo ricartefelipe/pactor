@@ -19,7 +19,6 @@ frontend/playwright-report
 .idea
 frontend/blob-report
 .vscode
-.claude
 backups
 **/*.dump
 **/*.sql
